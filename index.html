@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angry Birds Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="ui-overlay">
+            <div class="score-panel">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="level">Level: <span id="level">1</span></div>
+                <div class="birds-left">Birds: <span id="birds-left">3</span></div>
+            </div>
+            <div class="game-status" id="game-status"></div>
+            <div class="controls">
+                <button id="restart-btn">Restart Level</button>
+                <button id="next-level-btn" style="display: none;">Next Level</button>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="1200" height="600"></canvas>
+    </div>
+    
+    <div class="instructions">
+        <h3>How to Play:</h3>
+        <p>Click and drag the bird in the slingshot to aim and launch!</p>
+        <p>Destroy all the pigs to win the level!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #87CEEB 0%, #98FB98 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    position: relative;
+    border: 3px solid #8B4513;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    background: #87CEEB;
+}
+
+#gameCanvas {
+    display: block;
+    background: linear-gradient(to bottom, #87CEEB 0%, #98FB98 70%, #228B22 100%);
+    cursor: crosshair;
+}
+
+.ui-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.score-panel {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: rgba(139, 69, 19, 0.9);
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 0 0 15px 15px;
+    margin: 0 20px;
+}
+
+.game-status {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 20px 40px;
+    border-radius: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    display: none;
+}
+
+.controls {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px;
+    pointer-events: auto;
+}
+
+button {
+    padding: 12px 24px;
+    background: #FF6B35;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+}
+
+button:hover {
+    background: #FF4500;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.instructions {
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 600px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.instructions h3 {
+    color: #8B4513;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.instructions p {
+    color: #333;
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* Responsive design */
+@media (max-width: 1250px) {
+    #gameCanvas {
+        width: 100%;
+        height: auto;
+        max-width: 1200px;
+    }
+    
+    .game-container {
+        width: 100%;
+        max-width: 1200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .score-panel {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+    
+    .game-status {
+        font-size: 18px;
+        padding: 15px 25px;
+    }
+    
+    button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    .instructions {
+        margin: 15px;
+        padding: 15px;
+    }
+}
